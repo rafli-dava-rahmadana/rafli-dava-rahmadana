@@ -43,7 +43,7 @@
 
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=vscode,laragon,postgresql,github,androidstudio&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,docker,postgresql,github,androidstudio&theme=dark" />
 
 </div>
 
