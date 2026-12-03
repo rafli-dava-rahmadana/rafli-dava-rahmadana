@@ -58,6 +58,7 @@
 <div align="center">
 
 <h2><strong>CONTRIBUTION ACTIVITY</strong></h2>
+<h4>For the time being, all of my repositories are private, as they relate to hacking scripts.</h4>
 
 <img src="https://raw.githubusercontent.com/rafli-dava-rahmadana/rafli-dava-rahmadana/output/github-contribution-grid-snake-dark.svg" width="80%" alt="GitHub Contribution Snake" />
 
