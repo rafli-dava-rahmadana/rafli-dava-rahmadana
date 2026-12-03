@@ -10,7 +10,7 @@
 <img src="https://raw.githubusercontent.com/rafli-dava-rahmadana/rafli-dava-rahmadana/main/anime.jpg" width="180" alt="Anime Profile" />
 
 <h3><strong>FULLSTACK DEVELOPER</strong></h3>
-<p><strong>Code. Create. Innovate.</strong></p>
+<h4>For the time being, all of my repositories are private, as they relate to hacking scripts.</h4>
 
 </div>
 
@@ -56,7 +56,6 @@
 ---
 
 <div align="center">
-<h4>For the time being, all of my repositories are private, as they relate to hacking scripts.</h4>
 <p align="center">
   <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzZ0MG1sOTN6cjZ5NzhyejBpcWt4c3NyM2hkaHAzcm9yNnJvczhiYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/jHdwxXXcRAxJQSNpSk/giphy.gif" width="250"/>
 </p>
