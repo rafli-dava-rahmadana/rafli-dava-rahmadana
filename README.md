@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Fullstack+Developer;Web+Application+Developer;Building+Digital+Experiences;Always+Learning+New+Technologies" alt="Typing introduction" />
 
-<img src="https://raw.githubusercontent.com/rafli-dava-rahmadana/rafli-dava-rahmadana/main/anime.png" width="280" alt="Anime profile illustration" />
+<img src="https://raw.githubusercontent.com/rafli-dava-rahmadana/rafli-dava-rahmadana/main/anime.png"/>
 
 ### FULLSTACK DEVELOPER
 
