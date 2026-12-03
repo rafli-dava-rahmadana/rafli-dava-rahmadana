@@ -37,19 +37,13 @@
 
 <div align="center">
 
-<h2><strong>TECHNICAL SKILLS</strong></h2>
+### Tech Stack
 
-<h3><strong>Programming Languages</strong></h3>
+<img src="https://skillicons.dev/icons?i=python,java,php,nestjs,nextjs,laravel,html,css,javascript&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=html,css,javascript,php,python,java&theme=dark" />
+### Development Tools
 
-<h3><strong>Frameworks and Libraries</strong></h3>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,laravel&theme=dark" />
-
-<h3><strong>Development Tools</strong></h3>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,mysql,postgresql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,postgresql,github,androidstudio&theme=dark" />
 
 </div>
 
