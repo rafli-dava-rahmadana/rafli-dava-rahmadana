@@ -7,7 +7,7 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/rafli-dava-rahmadana/rafli-dava-rahmadana/main/anime.jpg" width="180" alt="Anime Profile" />
+<img src="https://raw.githubusercontent.com/rafli-dava-rahmadana/rafli-dava-rahmadana/main/image.jpg" width="180" />
 
 <h3><strong>FULLSTACK DEVELOPER</strong></h3>
 <h4>For the time being, all of my repositories are private, as they relate to hacking scripts.</h4>
