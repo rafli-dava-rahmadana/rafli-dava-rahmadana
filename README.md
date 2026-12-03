@@ -60,7 +60,9 @@
 <h2><strong>CONTRIBUTION ACTIVITY</strong></h2>
 <h4>For the time being, all of my repositories are private, as they relate to hacking scripts.</h4>
 
-<img src="https://raw.githubusercontent.com/rafli-dava-rahmadana/rafli-dava-rahmadana/output/github-contribution-grid-snake-dark.svg" width="80%" alt="GitHub Contribution Snake" />
+<p align="center">
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzZ0MG1sOTN6cjZ5NzhyejBpcWt4c3NyM2hkaHAzcm9yNnJvczhiYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/jHdwxXXcRAxJQSNpSk/giphy.gif" width="250"/>
+</p>
 
 </div>
 
