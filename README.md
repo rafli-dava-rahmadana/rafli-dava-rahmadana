@@ -1,20 +1,84 @@
-<div align="center">RAFLI DAVA RAHMADANA
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Fullstack+Developer;Web+Application+Developer;Building+Digital+Experiences;Always+Learning+New+Technologies" /><img src="https://raw.githubusercontent.com/rafli-dava-rahmadana/rafli-dava-rahmadana/main/anime.jpg" width="260" alt="Anime Profile" />FULLSTACK DEVELOPER
-Code. Create. Innovate.
-</div><div align="center">ABOUT ME
-I am Rafli Dava Rahmadana, a developer passionate about building modern web applications, exploring new technologies, and creating meaningful digital experiences.
 
-Fullstack Web Development · Frontend and Backend Engineering · Application Development · Continuous Learning
-</div><div align="center">TECHNICAL SKILLS
-Programming Languages
-<img src="https://skillicons.dev/icons?i=html,css,javascript,php,python,java&theme=dark" />Frameworks and Libraries
-<img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,laravel&theme=dark" />Development Tools
-<img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,mysql,postgresql&theme=dark" /></div><div align="center">CONTRIBUTION ACTIVITY
-<img src="https://raw.githubusercontent.com/rafli-dava-rahmadana/rafli-dava-rahmadana/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" /></div><div align="center">CONNECT WITH ME
+<div align="center">
+
+<h1><strong>RAFLI DAVA RAHMADANA</strong></h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Fullstack+Developer;Web+Application+Developer;Building+Digital+Experiences;Always+Learning+New+Technologies" alt="Typing Introduction" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/rafli-dava-rahmadana/rafli-dava-rahmadana/main/anime.jpg" width="180" alt="Anime Profile" />
+
+<h3><strong>FULLSTACK DEVELOPER</strong></h3>
+<p><strong>Code. Create. Innovate.</strong></p>
+
+</div>
+
+---
+
+<div align="center">
+
+<h2><strong>ABOUT ME</strong></h2>
+
+<p>
+<strong>I'm Rafli Dava Rahmadana</strong>, a developer passionate about building modern web applications, exploring new technologies, and creating meaningful digital experiences.
+</p>
+
+<p>
+<strong>Fullstack Web Development</strong> •
+<strong>Frontend and Backend Engineering</strong> •
+<strong>Application Development</strong> •
+<strong>Continuous Learning</strong>
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+<h2><strong>TECHNICAL SKILLS</strong></h2>
+
+<h3><strong>Programming Languages</strong></h3>
+
+<img src="https://skillicons.dev/icons?i=html,css,javascript,php,python,java&theme=dark" />
+
+<h3><strong>Frameworks and Libraries</strong></h3>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,laravel&theme=dark" />
+
+<h3><strong>Development Tools</strong></h3>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,mysql,postgresql&theme=dark" />
+
+</div>
+
+---
+
+<div align="center">
+
+<h2><strong>CONTRIBUTION ACTIVITY</strong></h2>
+
+<img src="https://raw.githubusercontent.com/rafli-dava-rahmadana/rafli-dava-rahmadana/output/github-contribution-grid-snake-dark.svg" width="80%" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+<div align="center">
+
+<h2><strong>CONNECT WITH ME</strong></h2>
+
 <a href="https://github.com/rafli-dava-rahmadana">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
+<br/><br/>
 
-Building something meaningful through code.
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=100&section=footer" /></div>
+<strong>Building something meaningful through code.</strong>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=100&section=footer" />
+
+</div>
