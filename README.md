@@ -39,7 +39,7 @@
 
 ### Tech Stack
 
-<img src="https://skillicons.dev/icons?i=python,java,php,nestjs,nextjs,laravel,html,css,javascript&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,php,golang,nestjs,nextjs,laravel,html,css,javascript&theme=dark" />
 
 ### Development Tools
 
