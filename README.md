@@ -60,7 +60,7 @@
 
 <div align="center">
 
-<h2><strong>CONNECT WITH ME</strong></h2>
+<h2><strong>Lets Connect</strong></h2>
 
 <a href="https://github.com/rafli-dava-rahmadana">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
