@@ -1,6 +1,6 @@
 <div align="center">
 
-<h2><strong>RAFLI DAVA RAHMADANA</strong></h2>
+<h2><strong>| RAFLI DAVA RAHMADANA |</strong></h2>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=3DFF3E&center=true&vCenter=true&width=600&lines=Game+Developer;Web+Application+Developer;Building+Digital+Experiences;Always+Learning+New+Technologies" alt="Typing Introduction" />
 
